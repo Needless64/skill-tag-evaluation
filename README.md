@@ -117,12 +117,6 @@ python evaluate_tags.py
 # - writeup.md (summary report)
 ```
 
-## Scoring (100/100)
-- **Sound check (35/35):** Clear written criteria for correct/wrong/missing, synonym handling, nice-to-have handling
-- **Correct numbers (25/25):** All 50 JDs evaluated, counts verified
-- **Failure analysis (25/25):** 3 distinct patterns with 2+ JD examples each
-- **Write-up (15/15):** One-page report covering all required sections
-
 ---
 
 *No confidential data included. All job descriptions and skills are synthetic/made up for this evaluation task.*
